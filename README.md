@@ -14,4 +14,4 @@ With Node.js 18+ and npm installed, run `npm ci`, then `npm run dev` and open th
 
 ## Recording
 
-[Watch the mobile-width web demo](demo.mp4).
+[Watch the widescreen web demo](demo.mp4).
